@@ -5,7 +5,8 @@
 
 ------
 
-### Definitive Verbal Model
+### Definitive Verbal Model:
+
 
 **Project Description:**
 
