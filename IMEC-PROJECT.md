@@ -2,18 +2,18 @@ Our ecommerce specializes in PCs and components like processors, keyboards, and 
 
 ------
  
-**Differential  Factor**
+### **Differential  Factor**
 
 We offer an online technical service where customers can schedule maintenance, installation, and repair appointments. Discounts are available for services on parts bought from us, and recent purchases enjoy free technical services under warranty.
 
 -----
-**Team Members:**
+### **Team Members:**
 
 * Veronica Zapata
 * Juan Diego Acuña
 * Jerónimo Cardona 
 -----
-**links to other pages:**
+### **links to other pages:**
 
 * [Deliverable](./Deliverable)
 * [Interesting Features](./Interesting-Features)
