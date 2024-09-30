@@ -11,3 +11,4 @@ Juan Diego Acuña
 Jerónimo Cardona 
 
 links to other pages:
+[Interesting Features](./Interesting-Features)
