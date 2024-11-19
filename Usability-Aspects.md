@@ -4,7 +4,7 @@
 
 # Usability Table
 
-| ** Usability** | **Explanation** | **Applies to our project (Yes/No)** |
+| **Usability** | **Explanation** | **Applies to our project (Yes/No)** |
 | ---------------------- | ----------- | ------------------ |
 | 1. Follows WCAG Standards                    | Users can create a project of projects and include persons | No                   |
 | 2.                     | Users can link the project with a calendar | Yes                   | 
