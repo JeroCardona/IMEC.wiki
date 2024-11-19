@@ -4,9 +4,9 @@
 
 # Usability Table
 
-| ** Usability** | **Explanation** | **Apply to our project (Yes/No)** |
+| ** Usability** | **Explanation** | **Applies to our project (Yes/No)** |
 | ---------------------- | ----------- | ------------------ |
-| 1.                     | Users can create a project of projects and include persons | No                   |
+| 1. Follows WCAG Standards                    | Users can create a project of projects and include persons | No                   |
 | 2.                     | Users can link the project with a calendar | Yes                   | 
 | 3.                     | Users can implement a percent bar to follow the process of the members of a project | In development                  |
 | 4.                     | Users can create a task table | Yes                   |
