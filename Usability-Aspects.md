@@ -4,8 +4,7 @@
 
 # Usability Table
 
-| ** Usability** | **Explanation** | **Apply to our project
- (Yes/No)** |
+| ** Usability** | **Explanation** | **Apply to our project (Yes/No)** |
 | ---------------------- | ----------- | ------------------ |
 | 1.                     | Users can create a project of projects and include persons | No                   |
 | 2.                     | Users can link the project with a calendar | Yes                   | 
