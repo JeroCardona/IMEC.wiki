@@ -16,10 +16,10 @@ Simplicity is one of the fundamental pillars of the application. The interfaces 
 
 | **Usability** | **Explanation** | **Applies to our project (Yes/No)** |
 | ---------------------- | ----------- | ------------------ |
-| **1. Follows WCAG Standards**                    | a | Yes                   |
-| **2. Stick to common design elements**                    | a | Yes                   | 
-| **3. Creates a visual hierarchy**                    | a | Yes                  |
-| **4. Simplify the navigation**                     | ae | Yes                   |
-| **5. Establish credibility**                    | a | Yes                    |
-| **6. The content is legible**                    | a | Yes                   |
-| **7. It is consistent**                    | a | Yes                   |
+| **1. Follows WCAG Standards**                    | Yes                   |
+| **2. Stick to common design elements**                    | Yes                   | 
+| **3. Creates a visual hierarchy**                    | Yes                  |
+| **4. Simplify the navigation**                     | Yes                   |
+| **5. Establish credibility**                    | Yes                    |
+| **6. The content is legible**                    | Yes                   |
+| **7. It is consistent**                    | Yes                   |
