@@ -54,7 +54,7 @@ The project aims to implement a comprehensive e-commerce system with two main se
 
 ### Class Diagram: 
 
-![UML IMEC](https://github.com/user-attachments/assets/cc1f5c7f-bc99-401a-ae41-930acb6cd9cd)
+![UML IMEC](diagramadeclases.png)
 
 
 
