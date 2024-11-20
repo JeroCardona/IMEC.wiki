@@ -60,6 +60,6 @@ The project aims to implement a comprehensive e-commerce system with two main se
 
 -----
 
-MVC Architecture Diagram: 
+### MVC Architecture Diagram: 
 
 ![MVC](https://github.com/user-attachments/assets/aed5cd23-ed7a-47fe-9ff8-8cec69de524d)
