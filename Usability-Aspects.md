@@ -15,7 +15,7 @@ Simplicity is one of the fundamental pillars of the application. The interfaces 
 # Usability Table
 
 | **Usability** | **Applies to our project (Yes/No)** |
-| ---------------------- | ----------- | ------------------ |
+| ---------------------- | ------------------ |
 | **1. Follows WCAG Standards**                    | Yes                   |
 | **2. Stick to common design elements**                    | Yes                   | 
 | **3. Creates a visual hierarchy**                    | Yes                  |
