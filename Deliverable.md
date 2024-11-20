@@ -60,6 +60,6 @@ The project aims to implement a comprehensive e-commerce system with two main se
 
 -----
 
-### MVC Architecture Diagram: 
+### Architecture Diagram: 
 
 ![Diagrama de Arquitectura IMEC](Diagrama%20de%20Arquitectura%20IMEC.png)
